@@ -44,7 +44,7 @@ def generate_number() -> int:
     """
     return random.randint(1, 100)
 
-@mcp.resource("info\\server")
+@mcp.resource("info//server")
 def get_info():
     '''get information about the server'''
     info ={
