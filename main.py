@@ -3,7 +3,7 @@ import json
 from fastmcp import FastMCP
 import random
 
-mcp = FastMCP("demo")
+mcp = FastMCP("simple_calculator")
 
 @mcp.tool()
 def add_2_nos(a: int, b: int) -> int:
@@ -44,7 +44,7 @@ def generate_number() -> int:
     """
     return random.randint(1, 100)
 
-@mcp.resource("info//server")
+@mcp.resource("info://server")
 def get_info():
     '''get information about the server'''
     info ={
